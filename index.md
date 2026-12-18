@@ -14,7 +14,7 @@ I am a PhD Candidate in the University of Texas at Austin Department of Astronom
 
 ## Research Interests
 
-- Resonant emission line astrophysics, particularly Mg II $\lambda\lambda2796,2803$ and Ly$\alpha$
+- Resonant emission line astrophysics, particularly Mg II λλ2796,2803 and Lyα
 - The sources of ionizing photons in the Epoch of Reionization
 - Indirect LyC escape fraction tracers
 
