@@ -8,13 +8,15 @@ layout: page
 
 ## Hi! My name is **Maya Debski**.<br>
 
-I am a third-year PhD student in the University of Texas at Austin Department of Astronomy.
+I am a fourth-year PhD student in the University of Texas at Austin Department of Astronomy.
 
 ---
 
 ## Research Interests
 
-- MgII
+- Resonant emission line astrophysics, particularly Mg II $\lambda\lambda2796,2803$ and Ly$\alpha$
+- The sources of ionizing photons in the Epoch of Reionization
+- Indirect LyC escape fraction tracers
 
 ---
 
