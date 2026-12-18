@@ -8,7 +8,7 @@ layout: page
 
 ## Hi! My name is **Maya Debski**.<br>
 
-I am a fourth-year PhD student in the University of Texas at Austin Department of Astronomy.
+I am a PhD Candidate in the University of Texas at Austin Department of Astronomy.
 
 ---
 
